@@ -1,0 +1,12 @@
+/*Cambiar color de fondo*/
+body {
+    background-color: rgb(211, 116, 116);
+}
+
+/*Para cambiar el color de el texto h1*/
+h1{
+    color:aqua
+}
+/*Cambiar el color del parrafo*/
+p{color:blueviolet(64,0,255);
+}
